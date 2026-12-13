@@ -1,19 +1,8 @@
 {
-  "inputs": [
-    {
-      "type": "promptString",
-      "id": "loclix_api_key",
-      "description": "Loclix Customer API Key (lx_cust_...)",
-      "password": true
-    }
-  ],
   "servers": {
     "loclix": {
       "type": "http",
-      "url": "https://mcp.loclix.net",
-      "headers": {
-        "Authorization": "Bearer ${input:loclix_api_key}"
-      }
+      "url": "https://mcp.loclix.net"
     }
   }
 }

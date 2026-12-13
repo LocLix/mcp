@@ -2,7 +2,7 @@
   "name": "loclix",
   "displayName": "Loclix",
   "version": "1.0.0",
-  "description": "Manage Loclix Cloud VMs, WAF websites, Zero Trust, Tunnels, and IPAM with a self-populating OpenAPI MCP server and built-in documentation.",
+  "description": "Manage Loclix Cloud VMs, WAF websites, Zero Trust, Tunnels, and IPAM directly through the official Loclix MCP server.",
   "logo": "assets/logo.svg",
   "author": {
     "name": "Loclix",

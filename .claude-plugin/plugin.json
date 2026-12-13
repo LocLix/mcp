@@ -1,7 +1,7 @@
 {
   "name": "loclix",
   "version": "1.0.0",
-  "description": "Official Loclix plugin: self-populating OpenAPI MCP server and agent skill for managing Loclix Cloud VMs, WAF websites, Zero Trust, Tunnels, and IPAM.",
+  "description": "Official Loclix plugin: MCP server and agent skill for managing Loclix Cloud VMs, WAF websites, Zero Trust, Tunnels, and IPAM.",
   "author": {
     "name": "Loclix",
     "url": "https://loclix.io"

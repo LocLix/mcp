@@ -1,3 +1,3 @@
+# Add to ~/.codex/config.toml and run `codex mcp login loclix`
 [mcp_servers.loclix]
 url = "https://mcp.loclix.net"
-bearer_token_env_var = "LOCLIX_API_KEY"

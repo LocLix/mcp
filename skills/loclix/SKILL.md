@@ -1,16 +1,16 @@
 ---
 name: loclix
-description: Manage Loclix Cloud VMs, WAF websites, security rules, upload file-type validation, Zero Trust applications, Tunnels, and IPAM through the self-populating Loclix MCP server (https://mcp.loclix.net).
+description: Manage Loclix Cloud VMs, WAF websites, security rules, upload file-type validation, Zero Trust applications, Tunnels, and IPAM through the official Loclix MCP server (https://mcp.loclix.net).
 ---
 
 # Loclix Platform Skill
 
 Use the `loclix` MCP server (`https://mcp.loclix.net`) to inspect and manage Loclix Cloud and Web resources safely.
 
-## How the Loclix MCP Server Works
-- **Self-populating tool catalog**: Every endpoint in the live Loclix Customer OpenAPI 3.1.0 specification (`https://api.loclix.net/v1/openapi.json`) is automatically exposed as a typed `loclix_*` MCP tool.
-- **Least-privilege scope filtering**: Only tools permitted by the authenticated `lx_cust_...` API key's scopes appear in `tools/list`.
-- **Built-in documentation**: Use `loclix_list_docs` and `loclix_read_doc` to consult up-to-date Loclix guides from `https://docs.loclix.dev` before making complex configuration changes.
+## Capabilities
+- **Full platform coverage**: Manage Loclix Cloud VMs, firewalls, WAF websites, TLS, caching, IP lists, Zero Trust applications, Tunnels, and IPAM through typed `loclix_*` tools.
+- **Least-privilege scopes**: Only tools permitted by the authenticated `lx_cust_...` API key's scopes appear in `tools/list`.
+- **Built-in documentation**: Use `loclix_list_docs` and `loclix_read_doc` to consult up-to-date Loclix guides from `https://docs.loclix.dev` before making configuration changes.
 
 ## Recommended Workflow
 1. **Verify identity & scopes first**: Call `loclix_get_me` (or `loclix_get_customer_me`) to see the active customer account, granted RBAC scopes, and enabled services (`waf`, `cloud`, `ipam`).

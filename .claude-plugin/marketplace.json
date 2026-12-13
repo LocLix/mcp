@@ -11,7 +11,7 @@
     {
       "name": "loclix",
       "source": "./",
-      "description": "Self-populating OpenAPI MCP server and skill for managing Loclix Cloud VMs, WAF websites, Zero Trust, Tunnels, and IPAM."
+      "description": "Official MCP server and skill for managing Loclix Cloud VMs, WAF websites, Zero Trust, Tunnels, and IPAM."
     }
   ]
 }

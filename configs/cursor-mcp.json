@@ -1,10 +1,7 @@
 {
   "mcpServers": {
     "loclix": {
-      "url": "https://mcp.loclix.net",
-      "headers": {
-        "Authorization": "Bearer ${env:LOCLIX_API_KEY}"
-      }
+      "url": "https://mcp.loclix.net"
     }
   }
 }
