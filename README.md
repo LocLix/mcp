@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="assets/logo.svg" alt="Loclix" height="36" />
+</p>
+
 # Loclix Official MCP Server & AI Plugins
 
 Connect **Antigravity**, **Claude Code**, **OpenAI Codex**, **T3 Code**, **Cursor**, **VS Code**, and any Streamable HTTP MCP client directly to your Loclix Cloud, WAF, Zero Trust, Tunnels, and IPAM services.

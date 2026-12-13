@@ -1,12 +1,21 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "net.loclix/mcp",
+  "title": "Loclix",
   "description": "Manage Loclix Cloud, WAF, Zero Trust, Tunnels, and IPAM directly from your AI coding assistant.",
+  "websiteUrl": "https://docs.loclix.dev/api/mcp/",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/LocLix/mcp/main/assets/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/LocLix/mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
