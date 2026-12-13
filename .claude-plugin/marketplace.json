@@ -1,0 +1,17 @@
+{
+  "name": "loclix",
+  "owner": {
+    "name": "Loclix",
+    "url": "https://loclix.io"
+  },
+  "metadata": {
+    "description": "Official Loclix plugins and MCP integrations for Cloud, WAF, Zero Trust, Tunnels, and IPAM."
+  },
+  "plugins": [
+    {
+      "name": "loclix",
+      "source": "./",
+      "description": "Self-populating OpenAPI MCP server and skill for managing Loclix Cloud VMs, WAF websites, Zero Trust, Tunnels, and IPAM."
+    }
+  ]
+}

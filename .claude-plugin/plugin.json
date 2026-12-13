@@ -1,0 +1,15 @@
+{
+  "name": "loclix",
+  "version": "1.0.0",
+  "description": "Official Loclix plugin: self-populating OpenAPI MCP server and agent skill for managing Loclix Cloud VMs, WAF websites, Zero Trust, Tunnels, and IPAM.",
+  "author": {
+    "name": "Loclix",
+    "url": "https://loclix.io"
+  },
+  "homepage": "https://docs.loclix.dev/api/mcp/",
+  "repository": "https://github.com/LocLix/mcp",
+  "license": "MIT",
+  "keywords": ["loclix", "waf", "cloud", "vps", "zero-trust", "tunnels", "ipam", "mcp"],
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/"
+}

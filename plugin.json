@@ -1,0 +1,18 @@
+{
+  "name": "loclix",
+  "displayName": "Loclix",
+  "version": "1.0.0",
+  "description": "Manage Loclix Cloud VMs, WAF websites, Zero Trust, Tunnels, and IPAM with a self-populating OpenAPI MCP server and built-in documentation.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Loclix",
+    "url": "https://loclix.io"
+  },
+  "homepage": "https://docs.loclix.dev/api/mcp/",
+  "repository": "https://github.com/LocLix/mcp",
+  "suggestedPrompts": [
+    "List my Loclix WAF websites and check if any have pending DNS or TLS issues",
+    "Show my Loclix Cloud VMs, their power state, and IPv4/IPv6 addresses",
+    "Configure strict file-type upload validation (png, jpg, webp, pdf) on /uploads for my website"
+  ]
+}

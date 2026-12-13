@@ -1,0 +1,3 @@
+[mcp_servers.loclix]
+url = "https://mcp.loclix.net/mcp"
+bearer_token_env_var = "LOCLIX_API_KEY"
