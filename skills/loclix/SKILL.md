@@ -1,11 +1,11 @@
 ---
 name: loclix
-description: Manage Loclix Cloud VMs, WAF websites, security rules, upload file-type validation, Zero Trust applications, Tunnels, and IPAM through the self-populating Loclix MCP server (https://mcp.loclix.net/mcp).
+description: Manage Loclix Cloud VMs, WAF websites, security rules, upload file-type validation, Zero Trust applications, Tunnels, and IPAM through the self-populating Loclix MCP server (https://mcp.loclix.net).
 ---
 
 # Loclix Platform Skill
 
-Use the `loclix` MCP server (`https://mcp.loclix.net/mcp`) to inspect and manage Loclix Cloud and Web resources safely.
+Use the `loclix` MCP server (`https://mcp.loclix.net`) to inspect and manage Loclix Cloud and Web resources safely.
 
 ## How the Loclix MCP Server Works
 - **Self-populating tool catalog**: Every endpoint in the live Loclix Customer OpenAPI 3.1.0 specification (`https://api.loclix.net/v1/openapi.json`) is automatically exposed as a typed `loclix_*` MCP tool.

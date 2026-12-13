@@ -1,7 +1,7 @@
 {
   "name": "loclix",
   "transport": "http",
-  "url": "https://mcp.loclix.net/mcp",
+  "url": "https://mcp.loclix.net",
   "headers": {
     "Authorization": "Bearer ${LOCLIX_API_KEY}"
   }

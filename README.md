@@ -2,7 +2,7 @@
 
 Connect **Antigravity**, **Claude Code**, **OpenAI Codex**, **Cursor**, **VS Code**, and any Streamable HTTP MCP client directly to your Loclix Cloud, WAF, Zero Trust, Tunnels, and IPAM services.
 
-- **Remote MCP Endpoint (Streamable HTTP):** `https://mcp.loclix.net/mcp`
+- **Remote MCP Endpoint (Streamable HTTP):** `https://mcp.loclix.net`
 - **Discovery Metadata:** `https://mcp.loclix.net/.well-known/mcp.json`
 - **Live OpenAPI 3.1.0 Spec:** `https://api.loclix.net/v1/openapi.json`
 - **Documentation & Playground:** `https://docs.loclix.dev/api/mcp/`
@@ -38,7 +38,7 @@ git clone https://github.com/LocLix/mcp.git ~/.gemini/config/plugins/loclix
 Add to `~/.codex/config.toml` (see [configs/codex.toml](configs/codex.toml)):
 ```toml
 [mcp_servers.loclix]
-url = "https://mcp.loclix.net/mcp"
+url = "https://mcp.loclix.net"
 bearer_token_env_var = "LOCLIX_API_KEY"
 ```
 
@@ -46,7 +46,7 @@ bearer_token_env_var = "LOCLIX_API_KEY"
 T3 Code automatically inherits `loclix` if you already installed it in Claude Code, Codex, or Cursor. To add it directly in T3 Code's MCP Gateway:
 1. Open **Settings → Tools → + Add server** in T3 Code.
 2. Select **HTTP / Streamable HTTP** and enter:
-   - **URL:** `https://mcp.loclix.net/mcp`
+   - **URL:** `https://mcp.loclix.net`
    - **Header:** `Authorization: Bearer lx_cust_...`
 3. All coding agents running inside T3 Code immediately share the self-populating Loclix tools (see [configs/t3code-mcp.json](configs/t3code-mcp.json)).
 
@@ -56,7 +56,7 @@ Add to `.cursor/mcp.json` (see [configs/cursor-mcp.json](configs/cursor-mcp.json
 {
   "mcpServers": {
     "loclix": {
-      "url": "https://mcp.loclix.net/mcp",
+      "url": "https://mcp.loclix.net",
       "headers": {
         "Authorization": "Bearer ${env:LOCLIX_API_KEY}"
       }
