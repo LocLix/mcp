@@ -42,6 +42,14 @@ url = "https://mcp.loclix.net/mcp"
 bearer_token_env_var = "LOCLIX_API_KEY"
 ```
 
+### T3 Code
+T3 Code automatically inherits `loclix` if you already installed it in Claude Code, Codex, or Cursor. To add it directly in T3 Code's MCP Gateway:
+1. Open **Settings → Tools → + Add server** in T3 Code.
+2. Select **HTTP / Streamable HTTP** and enter:
+   - **URL:** `https://mcp.loclix.net/mcp`
+   - **Header:** `Authorization: Bearer lx_cust_...`
+3. All coding agents running inside T3 Code immediately share the self-populating Loclix tools (see [configs/t3code-mcp.json](configs/t3code-mcp.json)).
+
 ### Cursor
 Add to `.cursor/mcp.json` (see [configs/cursor-mcp.json](configs/cursor-mcp.json)):
 ```json
